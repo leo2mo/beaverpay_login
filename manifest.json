@@ -1,0 +1,26 @@
+{
+  "name": "비버페이",
+  "short_name": "비버페이",
+  "description": "비버페이 로그인",
+  "start_url": "/beaverpay_login/index.html",
+  "scope": "/beaverpay_login/",
+  "display": "standalone",
+  "background_color": "#0D0620",
+  "theme_color": "#6C2FF2",
+  "orientation": "portrait",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
